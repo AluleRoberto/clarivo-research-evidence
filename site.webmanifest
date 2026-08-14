@@ -1,0 +1,18 @@
+{
+  "name": "Clarivo Research & Evidence",
+  "short_name": "Clarivo",
+  "description": "Clear evidence. Better decisions.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f1e8",
+  "theme_color": "#0d5b46",
+  "icons": [
+    {
+      "src": "assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

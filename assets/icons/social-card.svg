@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f4f1e8"/>
+  <circle cx="108" cy="89" r="310" fill="none" stroke="#d6e3dc" stroke-width="2"/>
+  <circle cx="108" cy="89" r="220" fill="none" stroke="#d6e3dc" stroke-width="2"/>
+  <rect x="70" y="70" width="74" height="74" rx="12" fill="#0d5b46"/>
+  <g fill="none" stroke="#fffef9" stroke-width="4" stroke-linecap="round">
+    <path d="M123 85a27 27 0 1 0 0 44"/>
+    <path d="M91 100h38M91 108h30M91 116h23"/>
+  </g>
+  <text x="172" y="104" fill="#10221c" font-family="Georgia, serif" font-size="40">Clarivo</text>
+  <text x="174" y="134" fill="#65766f" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">RESEARCH &amp; EVIDENCE</text>
+  <text x="70" y="340" fill="#10221c" font-family="Georgia, serif" font-size="72">Clear evidence.</text>
+  <text x="70" y="425" fill="#0d5b46" font-family="Georgia, serif" font-size="72">Better decisions.</text>
+  <line x1="70" y1="506" x2="1130" y2="506" stroke="#b7c7bf"/>
+  <text x="70" y="552" fill="#65766f" font-family="Arial, sans-serif" font-size="19" letter-spacing="2">UGANDA-FIRST · EAST AFRICA-AWARE · INTERNATIONALLY AVAILABLE</text>
+</svg>
